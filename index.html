@@ -124,12 +124,11 @@
 
       </p>
       <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
-        <div class="bg-white h-56 rounded-xl shadow flex items-center justify-center text-gray-400">
-          <img src="./Images/protfolio.png" alt="Project 1" class="w-full h-full object-cover" loading="lazy">
-
+         <div class="bg-white rounded-xl shadow overflow-hidden">
+          <img src="./Images/protfolio.png" alt="Project 1" class="w-full h-full object-contain p-2" loading="lazy">
         </div>
         <div class="bg-white rounded-xl shadow overflow-hidden">
-          <img src="./Images/menshop.png" alt="Project 1" class="w-full h-full object-contain p-2" loading="lazy">
+          <img src="./Images/shop.png" alt="Project 1" class="w-full h-full object-contain p-2" loading="lazy">
         </div>
 
        <div class="bg-white rounded-xl shadow overflow-hidden">
@@ -151,9 +150,75 @@
 
 
   <!------Footer section------>
-  <Footer>
 
-  </Footer>
+<footer class="bg-[#0d1233] text-white pt-16">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+    
+      <div>
+        <img src="./Images/logo.png" alt="Logo" class="w-24 h-auto mb-4">
+        <p class="text-gray-300 mb-4">
+          SawPie is your ultimate solution for fast, modern, and responsive websites.
+          Build amazing projects effortlessly with Tailwind CSS.
+        </p>
+        <div class="flex space-x-4 mt-4">
+          <!-- Facebook -->
+          <a href="#" class="hover:text-orange-500 transition">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M22.675 0H1.325C.593 0 0 .593 0 1.326v21.348C0 23.406.593 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.894-4.788 4.659-4.788 1.325 0 2.463.099 2.794.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.31h3.587l-.467 3.622h-3.12V24h6.116C23.407 24 24 23.407 24 22.674V1.326C24 .593 23.407 0 22.675 0z" />
+            </svg>
+          </a>
+
+          <a href="#" class="hover:text-orange-500 transition">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M23.954 4.569c-.885.392-1.83.656-2.825.775 1.014-.611 1.794-1.574 2.163-2.724-.951.555-2.005.959-3.127 1.184-.897-.959-2.178-1.555-3.594-1.555-2.717 0-4.92 2.203-4.92 4.917 0 .39.045.765.127 1.124-4.09-.205-7.72-2.165-10.148-5.144-.423.723-.666 1.561-.666 2.457 0 1.694.862 3.188 2.173 4.065-.802-.026-1.557-.247-2.216-.616v.061c0 2.364 1.683 4.338 3.918 4.782-.41.111-.842.171-1.287.171-.314 0-.615-.03-.916-.086.631 1.953 2.445 3.377 4.6 3.417-1.68 1.318-3.809 2.105-6.102 2.105-.396 0-.788-.023-1.175-.067 2.179 1.397 4.768 2.212 7.557 2.212 9.054 0 14-7.496 14-13.986 0-.21 0-.423-.015-.634.961-.689 1.8-1.56 2.46-2.548l-.047-.02z" />
+            </svg>
+          </a>
+           <a href="#" class="hover:text-orange-500 transition">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2.04c-5.5 0-9.96 4.46-9.96 9.96 0 4.41 2.87 8.17 6.84 9.49.5.09.68-.22.68-.49v-1.7c-2.78.61-3.37-1.34-3.37-1.34-.45-1.15-1.1-1.45-1.1-1.45-.9-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.88 1.5 2.3 1.06 2.86.81.09-.64.35-1.06.63-1.3-2.22-.25-4.56-1.11-4.56-4.93 0-1.09.39-1.98 1.03-2.67-.1-.25-.45-1.26.1-2.63 0 0 .84-.27 2.75 1.02a9.6 9.6 0 012.5-.34c.85 0 1.7.12 2.5.34 1.91-1.3 2.75-1.02 2.75-1.02.55 1.37.2 2.38.1 2.63.64.69 1.03 1.58 1.03 2.67 0 3.83-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.59.69.49 3.96-1.32 6.83-5.08 6.83-9.49 0-5.5-4.46-9.96-9.96-9.96z" />
+            </svg>
+          </a>
+          <a href="#" class="hover:text-orange-500 transition">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M19.6 3H4.4C3.64 3 3 3.64 3 4.4v15.2c0 .76.64 1.4 1.4 1.4h15.2c.76 0 1.4-.64 1.4-1.4V4.4c0-.76-.64-1.4-1.4-1.4zm-9.6 15.2c-3.3 0-6-2.7-6-6s2.7-6 6-6 6 2.7 6 6-2.7 6-6 6zm6.8-10.4c-.8 0-1.4-.64-1.4-1.4s.64-1.4 1.4-1.4 1.4.64 1.4 1.4-.64 1.4-1.4 1.4z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-semibold mb-6">Quick Links</h3>
+        <ul class="space-y-3 text-gray-300">
+          <li><a href="#" class="hover:text-orange-500 transition">Home</a></li>
+          <li><a href="#" class="hover:text-orange-500 transition">About</a></li>
+          <li><a href="#" class="hover:text-orange-500 transition">Services</a></li>
+          <li><a href="#" class="hover:text-orange-500 transition">Blog</a></li>
+          <li><a href="#" class="hover:text-orange-500 transition">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-xl font-semibold mb-6">Subscribe</h3>
+        <p class="text-gray-300 mb-4">Get the latest updates and offers directly in your inbox.</p>
+        <form class="flex flex-col sm:flex-row gap-2">
+          <input type="email" placeholder="Your email"
+                 class="w-full sm:w-auto px-4 py-2 rounded-md border border-gray-400 focus:outline-none focus:border-orange-500">
+          <button type="submit"
+                  class="bg-orange-600 px-6 py-2 rounded-md text-white font-semibold hover:bg-transparent border-2 border-orange-600 duration-300">
+            Subscribe
+          </button>
+        </form>
+      </div>
+
+    </div>
+
+    <hr class="my-10 border-gray-700">
+
+    <p class="text-center text-gray-400">&copy; 2025 SawPie. All Rights Reserved.</p>
+  </div>
+</footer>
+
 </body>
 
 </html>
