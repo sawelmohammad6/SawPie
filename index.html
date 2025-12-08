@@ -8,41 +8,88 @@
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 
-<body>
-  <!-- ------Navbar------ -->
-  <nav class="bg-[#0d1233]">
-    <div class="container mx-auto lg:px-24 px-5 space-x-5">
-      <div class="flex text-white justify-between">
-        <div class="flex justify-center items-center ">
-          <div>
-           <img src="./Images/logo.png" alt="" class="w-20 h-auto" />
+<body class="bg-gray-50">
 
-          </div>
-          <div class="space-x-4 text-lg font-semibold">
-            <a class=" hover:text-rose-600 duration-300" href="#">Home</a>
-            <a class=" hover:text-rose-600 duration-300" href="#">About</a>
-            <a class=" hover:text-rose-600 duration-300" href="#">Services</a>
-            <a class=" hover:text-rose-600 duration-300" href="#">Blog</a>
-            <a class=" hover:text-rose-600 duration-300" href="#">Contact</a>
+  <!-- ===== Navbar ===== -->
+  <nav class="bg-[#0d1233] text-white">
+    <div class="max-w-7xl mx-auto px-5 lg:px-24">
+      <div class="flex justify-between items-center py-4">
+        <!-- Logo + Links -->
+        <div class="flex items-center space-x-4">
+          <img src="./Images/logo.png" alt="Logo" class="w-20 h-auto" />
+          <div class="hidden md:flex space-x-4 text-lg font-semibold">
+            <a class="hover:text-orange-500 transition" href="#">Home</a>
+            <a class="hover:text-orange-500 transition" href="#">About</a>
+            <a class="hover:text-orange-500 transition" href="#">Services</a>
+            <a class="hover:text-orange-500 transition" href="#">Blog</a>
+            <a class="hover:text-orange-500 transition" href="#">Contact</a>
           </div>
         </div>
 
-        <div class=" space-x-5 py-4 ">
+        <!-- Buttons -->
+        <div class="hidden md:flex space-x-4">
           <button class="text-lg font-semibold">Login</button>
           <button
-            class="bg-orange-600 px-4 py-2 rounded-md text-lg font-semibold hover:bg-transparent border-2 border-orange-600 duration-300">Get
-            Started</button>
+            class="bg-orange-600 px-4 py-2 rounded-md text-lg font-semibold hover:bg-transparent border-2 border-orange-600 duration-300">
+            Get Started
+          </button>
         </div>
 
+        <!-- Hamburger Menu -->
+        <div class="md:hidden flex items-center">
+          <button id="menu-btn" class="focus:outline-none">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2"
+              viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden md:hidden flex flex-col space-y-3 pb-4">
+        <a class="hover:text-orange-500 transition" href="#">Home</a>
+        <a class="hover:text-orange-500 transition" href="#">About</a>
+        <a class="hover:text-orange-500 transition" href="#">Services</a>
+        <a class="hover:text-orange-500 transition" href="#">Blog</a>
+        <a class="hover:text-orange-500 transition" href="#">Contact</a>
+        <div class="flex flex-col space-y-2 mt-2">
+          <button class="text-lg font-semibold">Login</button>
+          <button
+            class="bg-orange-600 px-4 py-2 rounded-md text-lg font-semibold hover:bg-transparent border-2 border-orange-600 duration-300">
+            Get Started
+          </button>
+        </div>
       </div>
     </div>
   </nav>
+  
  <!--------Main Section-------->
-  <Main>
+ 
+<section class="bg-gradient-to-r from-[#0d1233] to-[#1a1f4d] py-24">
+    <div class="max-w-7xl mx-auto px-6 text-center text-white">
+      <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold mb-6">
+        Build Your Dream Website with <span class="text-orange-500">SawPie</span>
+      </h1>
+      <p class="text-lg sm:text-xl md:text-xl text-gray-300 mb-10 max-w-3xl mx-auto">
+        Fast, modern & responsive web design using Tailwind CSS. Create stunning websites without writing
+        custom CSS.
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center gap-4">
+        <button
+          class="bg-orange-600 px-8 py-3 rounded-md text-lg font-semibold hover:bg-transparent border-2 border-orange-600 duration-300">
+          Get Started
+        </button>
+        <button
+          class="bg-white text-black px-8 py-3 rounded-md text-lg font-semibold hover:bg-gray-200 duration-300">
+          Learn More
+        </button>
+      </div>
+    </div>
+  </section>
 
-  </Main>
 
-
+  
   <!------Footer section------>
   <Footer>
 
